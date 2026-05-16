@@ -1,0 +1,17 @@
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Project generated files
+hashes.json
+events.log
+monitor.log
+
+# Private config
+config.json
+
+# macOS
+.DS_Store

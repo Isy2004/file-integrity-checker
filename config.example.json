@@ -1,0 +1,7 @@
+{
+  "paths_to_monitor": [
+    "/Users/yourname/Documents/test-folder"
+  ],
+  "hash_algorithm": "sha256",
+  "discord_webhook_url": "DISCORD_WEBHOOK_URL_HERE"
+}
